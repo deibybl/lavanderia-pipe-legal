@@ -21,3 +21,7 @@ Las direcciones quedarán así (reemplaza TU-USUARIO por tu usuario de GitHub):
 La política incluye el marcador `[COMPLETAR NOMBRE O RAZÓN SOCIAL...]`. Sustitúyelo por la identidad legal real del responsable del negocio y agrega NIT/identificación cuando corresponda. Verifica dirección, correo y WhatsApp, y confirma que PIPE pueda atender solicitudes de titulares. Revisa también que las finalidades y proveedores descritos coincidan con los procesos reales. Este material es una base operativa, no asesoría jurídica.
 
 No publiques claves, tokens ni secretos de Meta, WhatsApp o Supabase. No ingreses las URLs en Meta hasta comprobar que abren en una ventana privada.
+
+
+## Actualización de navegación
+Se unificó el enlace “Información legal” en las tres páginas internas. Ahora aparece como un botón independiente, con separación visual del rótulo de sección, estados de enfoque accesibles y adaptación para pantallas pequeñas.
